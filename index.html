@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+  <link rel="Stylesheet" href="Stylesheet.css">
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Toy Gallery</title>
+    </head>
+    
+    <h1>Inside the Man Cave</h1>
+    
+     <body>
+         
+   <div class="gallery">
+    <img src="Images/IMG_1705.jpeg" alt="Gallery Image 1" onmouseover="changePreview(this)">
+    <img src="Images/IMG_1582.JPG" alt="Gallery Image 2" onmouseover="changePreview(this)">
+    <img src="Images/IMG_1567.JPG" alt="Gallery Image 3" onmouseover="changePreview(this)">
+    <img src="Images/IMG_0834.jpeg" alt="Gallery Image 4" onmouseover="changePreview(this)">
+    <img src="Images/GMG05330-Enhanced-NR.jpeg" alt="Gallery Image 5" onmouseover="changePreview(this)">
+    <img src="Images/3B47B09B-A41E-4292-AB76-BEC0573CCBE6.jpg" alt="Gallery Image 6" onmouseover="changePreview(this)">
+</div>
+    
+ <!-- Large Preview Image -->
+<div class="preview-container">
+    <img id="preview-image" src="image1.jpg" alt="Large Preview">
+</div>
+
+<script>
+function changePreview(thumbnail) {
+    document.getElementById("preview-image").src = thumbnail.src;
+}
+</script>   
+
+         
+      <a href="https://girardalphonse.github.io/PhoToygraphy_2/">
+    <h1>Back to Home</h1>
+</a>
+    
+    </body>
+    
+    
+</html>
